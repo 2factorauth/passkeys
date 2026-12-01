@@ -1,8 +1,9 @@
 {
   "Fastmail": {
     "mfa": "allowed",
-    "documentation": "https://www.fastmail.com/help/account/2fa.html",
-    "notes": "Setup requires SMS verification.",
+    "passwordless": "allowed",
+    "documentation": "https://www.fastmail.help/hc/en-us/articles/10351615144335-Passkeys",
+    "notes": "Enabling two-step verification requires a recovery phone number.",
     "categories": "email"
   }
 }
