@@ -1,7 +1,9 @@
 {
   "Bitwarden": {
     "mfa": "allowed",
-    "documentation": "https://bitwarden.com/help/setup-two-step-login-fido/",
+    "passwordless": "allowed",
+    "documentation": "https://bitwarden.com/help/login-with-passkeys/",
+    "notes": "Passkey login is available in the web app and Chromium browser extensions. Unlocking the vault with the same passkey requires encryption to be enabled for a PRF-capable passkey.",
     "categories": "identity"
   }
 }
