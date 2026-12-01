@@ -1,8 +1,12 @@
 {
-  "Boursorama": {
+  "BoursoBank": {
+    "img": "boursorama.com.svg",
     "passwordless": "allowed",
     "documentation": "https://www.boursobank.com/aide-en-ligne/securite/proteger-mon-espace-client/question/5165516",
-    "categories": "investing",
+    "categories": [
+      "banking",
+      "investing"
+    ],
     "regions": [
       "fr"
     ]
