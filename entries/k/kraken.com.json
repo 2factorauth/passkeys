@@ -1,7 +1,8 @@
 {
   "Kraken": {
     "mfa": "allowed",
-    "documentation": "https://support.kraken.com/hc/en-us/articles/360000426923",
+    "passwordless": "allowed",
+    "documentation": "https://support.kraken.com/articles/passwordless-sign-in",
     "categories": "cryptocurrencies"
   }
 }
