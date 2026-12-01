@@ -1,0 +1,8 @@
+{
+  "Mixpanel": {
+    "passwordless": "allowed",
+    "documentation": "https://docs.mixpanel.com/docs/access-security/login-methods#passkey-login",
+    "recovery": "https://docs.mixpanel.com/docs/access-security/login-methods#recovery-codes",
+    "categories": "marketing"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "EQ Bank": {
+    "passwordless": "allowed",
+    "documentation": "https://www.eqbank.ca/education-centre/passkeys",
+    "notes": "Passkey sign-in is available only in the EQ Bank mobile app on iOS and Android.",
+    "regions": [
+      "ca"
+    ],
+    "categories": "banking"
+  }
+}
