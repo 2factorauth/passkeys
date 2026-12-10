@@ -1,14 +1,10 @@
 {
   "Vanguard": {
-    "mfa": "allowed",
-    "passkeys-mfa": "false",
     "passwordless": "allowed",
     "documentation": "https://investor.vanguard.com/trust-security#modal-securitykey",
-    "notes": "Passkey key support requires a phone number as a backup. Existing security keys as mfa currently still work",
+    "notes": "Requires a phone number as a backup. After registering at least two passkeys, the password can be disabled. Security keys already registered as a second factor continue to work, but new ones can no longer be added.",
     "img": "vanguard.svg",
     "regions": [
-      "-gb",
-      "-au",
       "us"
     ],
     "categories": "investing"
