@@ -1,0 +1,11 @@
+{
+  "EE": {
+    "passwordless": "allowed",
+    "documentation": "https://ee.co.uk/help/profile/registration-setup/about-passkeys",
+    "notes": "Adding a passkey disables password sign-in. If the passkey is unavailable, EE sends one-time codes to both the account email and mobile number.",
+    "regions": [
+      "gb"
+    ],
+    "categories": "utilities"
+  }
+}
