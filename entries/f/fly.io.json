@@ -1,0 +1,9 @@
+{
+  "Fly.io": {
+    "mfa": "allowed",
+    "passwordless": "allowed",
+    "documentation": "https://community.fly.io/t/passkeys-or-yet-another-way-to-sign-in-to-fly-io/29364",
+    "notes": "The sign-in page offers a passkey in browsers that have signed in to the account before. In a new browser, sign in once with an emailed code first.",
+    "categories": "cloud"
+  }
+}
